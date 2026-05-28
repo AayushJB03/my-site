@@ -1,7 +1,8 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Mail, Github, Linkedin, ArrowDown } from "lucide-react";
+import { Mail, ArrowDown } from "lucide-react";
+import { GithubIcon, LinkedInIcon } from "@/components/Icons";
 
 const container = {
   hidden: {},
@@ -10,7 +11,11 @@ const container = {
 
 const item = {
   hidden: { opacity: 0, y: 28 },
-  show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] } },
+  show: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.6, ease: [0.22, 1, 0.36, 1] as [number, number, number, number] },
+  },
 };
 
 export default function Hero() {
@@ -107,7 +112,7 @@ export default function Hero() {
             className="text-[#a0a0a0] hover:text-[#6366f1] transition-colors"
             aria-label="GitHub"
           >
-            <Github size={20} />
+            <GithubIcon size={20} />
           </a>
           <a
             href="https://linkedin.com/in/aayush-bhadbhade"
@@ -116,7 +121,7 @@ export default function Hero() {
             className="text-[#a0a0a0] hover:text-[#6366f1] transition-colors"
             aria-label="LinkedIn"
           >
-            <Linkedin size={20} />
+            <LinkedInIcon size={20} />
           </a>
         </motion.div>
       </motion.div>

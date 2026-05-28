@@ -1,6 +1,7 @@
 import FadeIn from "@/components/FadeIn";
 import { projects } from "@/data/portfolio";
-import { Github, ExternalLink } from "lucide-react";
+import { ExternalLink } from "lucide-react";
+import { GithubIcon } from "@/components/Icons";
 
 export default function Projects() {
   return (
@@ -36,7 +37,7 @@ export default function Projects() {
                         className="text-[#a0a0a0] hover:text-[#f0f0f0] transition-colors"
                         aria-label="GitHub repository"
                       >
-                        <Github size={17} />
+                        <GithubIcon size={17} />
                       </a>
                     )}
                     {project.demo && (

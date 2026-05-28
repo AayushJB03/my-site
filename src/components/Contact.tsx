@@ -1,5 +1,6 @@
 import FadeIn from "@/components/FadeIn";
-import { Mail, Github, Linkedin } from "lucide-react";
+import { Mail } from "lucide-react";
+import { GithubIcon, LinkedInIcon } from "@/components/Icons";
 
 const links = [
   {
@@ -9,13 +10,13 @@ const links = [
     href: "mailto:aayushjb14@gmail.com",
   },
   {
-    icon: Github,
+    icon: GithubIcon,
     label: "GitHub",
     value: "github.com/AayushJB03",
     href: "https://github.com/AayushJB03",
   },
   {
-    icon: Linkedin,
+    icon: LinkedInIcon,
     label: "LinkedIn",
     value: "linkedin.com/in/aayush-bhadbhade",
     href: "https://linkedin.com/in/aayush-bhadbhade",
